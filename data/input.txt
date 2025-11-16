@@ -1,0 +1,19 @@
+Hello Team,
+
+Please contact our support team at support@company.com for any issues.
+You can also reach John at john.doe@gmail.com or Jane at jane_smith@yahoo.com.
+
+Our departments:
+- Sales: sales@company.com, mike.sales@company.com
+- HR: hr@company.com, recruitment@company.com
+- IT: tech.support@company.org
+
+For partnerships, email: partnerships@business.com
+
+Remember to CC: admin@company.com on important matters.
+
+Best regards,
+The Team
+
+Duplicate email: support@company.com
+Another one: john.doe@gmail.com
